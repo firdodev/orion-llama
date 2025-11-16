@@ -1,0 +1,38 @@
+{
+  "name": "orion-lead-generation",
+  "version": "1.0.0",
+  "description": "AI-powered lead generation platform using Google Maps and Google Sheets - Built with Llama/Ollama",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "vercel",
+    "serverless",
+    "llama",
+    "ollama",
+    "ai",
+    "lead-generation",
+    "google-maps",
+    "google-sheets",
+    "business-leads",
+    "react-native",
+    "expo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "vercel": "^33.0.0"
+  }
+}
